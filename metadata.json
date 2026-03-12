@@ -1,0 +1,5 @@
+{
+  "name": "AI PPT Generator",
+  "description": "A web app to quickly generate presentations with AI, featuring a chat interface and model selection.",
+  "requestFramePermissions": []
+}
